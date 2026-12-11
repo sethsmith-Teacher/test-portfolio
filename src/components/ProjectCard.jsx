@@ -1,4 +1,4 @@
-import projects from '../projects'
+import projects from "../data/project";
 
 function ProjectCard(props) {
   return (
