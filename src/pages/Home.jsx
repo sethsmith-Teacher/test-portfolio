@@ -7,6 +7,8 @@ function Home() {
       <h1 className="text-5xl font-bold">Smith</h1>
       <p className="text-xl">One sentence about you.</p>
     </div>
+
+    
   )
 }
 
