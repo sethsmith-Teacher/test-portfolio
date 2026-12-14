@@ -1,7 +1,7 @@
 
 const projects = [
   {
-    title: "Mystery Game",
+    title: "Mystery Game THIS YEAR",
     date: "Nov 2026",
     description: "A choose your own adventure built in HTML.",
     image: "images/mystery-game.png",
